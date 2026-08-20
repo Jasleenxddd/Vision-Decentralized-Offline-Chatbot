@@ -49,10 +49,10 @@ The chatbot employs a multimodal architecture, harnessing the capabilities of va
     ```
   ### Pull Docker Image
 
-  Alternatively, you can pull the Docker image from [puravsaluja/offlinemultimodelvisionchatbot](https://hub.docker.com/r/jotsbindra/offlinemultimodelvisionchatbot):
+  Alternatively, you can pull the Docker image from [jasleenxddd/offlinemultimodelvisionchatbot](https://hub.docker.com/r/jasleenxddd/offlinemultimodelvisionchatbot):
 
 ```bash
-docker pull puravsaluja/offlinemultimodelvisionchatbot
+docker pull jasleenxddd/offlinemultimodelvisionchatbot
 ```
 
 ### Download Required Models
